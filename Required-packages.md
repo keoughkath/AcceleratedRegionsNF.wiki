@@ -1,5 +1,6 @@
 BEDtools 
-PHAST
+
+[PHAST](https://github.com/CshlSiepelLab/phast)
 
 Python packages:
 pandas
