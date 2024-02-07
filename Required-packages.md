@@ -2,10 +2,11 @@ BEDtools
 
 [PHAST](https://github.com/CshlSiepelLab/phast)
 
-Python packages:
+**Python packages:**
+
 pandas
 
-Packages for M1 chip:
+**Packages for M1 chip:**
 
 mafSpeciesSubset: http://hgdownload.soe.ucsc.edu/admin/exe/macOSX.arm64/
 
